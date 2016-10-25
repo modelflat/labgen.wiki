@@ -9,6 +9,7 @@ simply ignored.
 ##
 ```
 `name` - identifier of this template object
+
 `++<parameter name>` - template parameter definition
 
 ## Template parameters
