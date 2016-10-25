@@ -1,5 +1,3 @@
-# Template files
-
 Template file can contain template definitions only. All text that is not inside template definition brackets will be
 simply ignored.
 
@@ -14,7 +12,7 @@ plain text with command @invocations and parameter %%injections
 ```
 `name` - identifier of this template object
 
-## Template parameters:
+## Template parameters
 Let's look at sample template:
 ```
 ##template1
@@ -52,7 +50,7 @@ params inside template: a=value a; b=default b; c=value c; d=default d; e=value 
 ## Command invocations
 Command invocations in template's body are resolved the same way as they do in [source file](https://github.com/modelflat/labgen/wiki/Source-Files).
 
-## Nested templates:
+## Nested templates
 Templates can invoke other templates. Recursive calls are not allowed.
 
 ## Options
