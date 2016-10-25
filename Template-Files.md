@@ -5,12 +5,11 @@ simply ignored.
 ```
 ##<name>
 [++<parameter name>]
-...
-plain text with command @invocations and parameter %%injections
-...
+[template body]
 ##
 ```
 `name` - identifier of this template object
+`++<parameter name>` - template parameter definition
 
 ## Template parameters
 Let's look at sample template:
